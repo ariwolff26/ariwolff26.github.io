@@ -1,0 +1,33 @@
+/* Add your CSS rules below. */
+
+body {
+  background-color: lightblue;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+}
+
+p {
+  color: darkgreen;
+  font-size: 18px;
+}
+
+img {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  display: block;
+  margin: auto;
+  border: 3px solid navy;
+}
+
+ul {
+  background-color: #f0f0f0;
+  padding: 20px 40px;
+  width: 200px;
+  max-width: calc(100% - 80px);
+  margin: auto;
+}
